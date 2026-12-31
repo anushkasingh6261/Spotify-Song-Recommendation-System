@@ -20,6 +20,20 @@ Try the deployed application:
 
 Explore music recommendations and discover your next favourite song!
 
+## 🖥️ Application Preview
+
+### 🏠 Homepage & Music Dashboard
+
+![Homepage](images/homepage.png)
+
+### 🔍 Song Search
+
+![Song Search](images/song-search.png)
+
+### 🎵 Song Recommendations
+
+![Recommendations](images/recommendations.png)
+
 ## 📌 Project Overview
 
 The Spotify Song Recommendation System is a content-based music recommendation application that suggests songs based on the lyrical similarity of tracks.
