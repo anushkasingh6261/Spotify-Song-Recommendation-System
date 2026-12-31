@@ -111,7 +111,7 @@ Spotify-Song-Recommendation-System/
 ### 1. Clone the repository
 
 ```bash
-[git clone YOUR_GITHUB_REPOSITORY_URL](https://github.com/anushkasingh6261/Spotify-Song-Recommendation-System/tree/main)
+https://github.com/anushkasingh6261/Spotify-Song-Recommendation-System/tree/main
 ```
 
 ### 2. Navigate to the project directory
